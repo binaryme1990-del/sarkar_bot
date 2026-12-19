@@ -1,6 +1,6 @@
 {
   "masterEnabled": true,
   "message": "",
-  "blockedNames": ["Test123"],
+  "blockedNames": [],
   "users": {}
 }
