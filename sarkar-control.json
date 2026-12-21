@@ -1,6 +1,58 @@
 {
   "masterEnabled": true,
   "message": "",
+  "accessMode": "activation",
   "blockedNames": [],
+  "blockedDevices": [],
+  "activations": {
+    "62916045d62982b42ba918c2e33679f5d43d7678d1c4cae0a9a57e11b6f00bb5": {
+      "name": "Owner (zavi)",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    },
+    "87c197a9953e1bd3fdb453a865330b51cc2a450139f9e84d8ed4c3871622ac39": {
+      "name": "User 1",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    },
+    "4f7152479668dfe29677f7a893b3fe92cd6d6a7f960719e5049064c8ed4a4717": {
+      "name": "User 2",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    },
+    "b64e8b79a12cfee8e792c654a16436a600600b5936f63560b64f6906dabe132c": {
+      "name": "User 3",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    },
+    "aab779890f03a91a901251bdcccd94b3b783ec46addb704a92567ae103dc310a": {
+      "name": "User 4",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    },
+    "b73777c3f54d22b3f62b61a01a45dc9521c3ac7bc46310e453207c557c6e76ad": {
+      "name": "User 5",
+      "enabled": true,
+      "expires": "",
+      "boundDevices": [],
+      "maxDevices": 2,
+      "issued": "2026-12-21"
+    }
+  },
   "users": {}
 }
