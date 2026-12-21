@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://binaryme1990-del.github.io/sarkar_bot/sitemap.xml
