@@ -1,7 +1,7 @@
 {
   "masterEnabled": true,
   "message": "",
-  "accessMode": "activation",
+  "accessMode": "device",
   "blockedNames": [],
   "blockedDevices": [],
   "activations": {
